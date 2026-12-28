@@ -19,7 +19,7 @@
 }
 
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 92px; -webkit-text-size-adjust: 100%; }
+html { --menu: 92px; scroll-behavior: smooth; scroll-padding-top: var(--menu); -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: #fff; color: var(--ink); font: 400 18px/1.6 var(--body); overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3 { margin: 0; font-family: var(--head); font-weight: 600; line-height: 1.14; text-wrap: balance; }
@@ -81,8 +81,8 @@ p .brush { white-space: nowrap; }
 .walk .wrap { width: 100%; padding-block: 160px clamp(36px, 5vw, 64px); }
 .walk p { margin-top: 16px; }
 .walk .size { align-self: center; margin: 0; color: #e8e2d8; }
-.walk iframe { display: block; width: 100%; height: min(92svh, 860px); border: 0; }
-.walk.live { display: block; }
+.walk iframe { display: block; width: 100%; height: clamp(460px, 100svh - var(--menu), 900px); border: 0; }
+.walk.live { display: block; min-height: 0; }
 .walk.live > img, .walk.live > .wrap, .walk.live::after { display: none; }
 
 /* ---------- plan and photo spots ---------- */
@@ -216,7 +216,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .story-head, .plan-grid, .plan-foot, .street-grid, .pond-grid, .drawings-head, .sushi, .well { grid-template-columns: minmax(0, 1fr); }
   .noren a { height: 54px; padding-bottom: 12px; font-size: 15px; }
   .noren a:hover, .noren a[aria-current] { height: 62px; }
-  html { scroll-padding-top: 76px; }
+  html { --menu: 76px; }
   .sushi .big { order: -1; min-height: 0; aspect-ratio: 4 / 3; }
   .sushi .text { padding-right: var(--gut); }
   .well .big { min-height: 0; aspect-ratio: 1; }

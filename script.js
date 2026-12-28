@@ -24,7 +24,13 @@
     frame.allow = 'fullscreen';
     $('#walk').append(frame);
     $('#walk').classList.add('live');
-    frame.focus();
+    $('#walk').scrollIntoView();
+    frame.focus({ preventScroll: true });
+    // Stop drawing the 3D view while it is scrolled out of sight
+    let seen = true;
+    const hold = () => { if (frame.contentWindow) frame.contentWindow.__hold = !seen; };
+    frame.onload = hold;
+    new IntersectionObserver(([v]) => { seen = v.isIntersecting; hold(); }).observe(frame);
   });
 
   // Plan: the same nine pins on the floor plan and on the view from above
