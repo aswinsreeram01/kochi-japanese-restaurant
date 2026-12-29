@@ -16,11 +16,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&family=Yuji+Boku&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.noren.tucked { translate: none; }</style></noscript>
 </head>
 <body id="top">
 <a class="skip" href="#story">Skip to the design</a>
 
-<nav class="noren" aria-label="Sections">
+<nav class="noren tucked" aria-label="Sections">
   <a href="#story">Story</a>
   <a href="#walk">3D walk</a>
   <a href="#plan">Plan</a>
@@ -33,10 +34,7 @@
   <div class="wrap">
     <h1>Japanese restaurant, Kochi</h1>
     <p>A tiled gate, a koi pond and a little sushi house, designed for the ground floor of a building in Kochi, Kerala.</p>
-    <div class="actions">
-      <a class="btn" href="#walk">Walk through it in 3D</a>
-      <a class="btn line" href="#drawings">Download the drawings</a>
-    </div>
+    <a class="enter" href="#story">Scroll to come in <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l7 7 7-7"/></svg></a>
   </div>
 </header>
 
@@ -95,58 +93,54 @@
   </div>
 </section>
 
-<section class="plan wrap" id="plan">
-  <h2>33 seats around a koi pond</h2>
-  <div class="plan-grid">
-    <div>
-      <div class="views" role="group" aria-label="View">
-        <button type="button" data-view="plan" aria-pressed="true">Floor plan</button>
-        <button type="button" data-view="above" aria-pressed="false">From above</button>
-      </div>
-      <div class="stage" id="stage" data-view="plan">
+<section class="plan" id="plan">
+  <div class="wrap"><h2>33 seats around a koi pond</h2></div>
+  <div class="tour" id="tour">
+    <div class="pinned">
+      <div class="stage" id="stage">
         <img class="drawn" src="img/plan.webp" width="1800" height="1460" loading="lazy" alt="Floor plan: arrival and cash counter on the left, koi pond in the middle, sushi bar and kitchen on the right, toilets in the right extension">
-        <img class="top" src="img/above-1600.webp" srcset="img/above-800.webp 800w, img/above-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" width="1600" height="1000" loading="lazy" alt="The restaurant seen from above with the roof lifted off">
-        <span class="name" style="left:50.2%;top:4%">Road</span>
-        <span class="name on" style="left:20.3%;top:25.4%">Entrance</span>
+        <svg class="route" viewBox="0 0 1000 811" aria-hidden="true"><g class="dots"><path d="M207 58C209 70 222 104 221 130C220 156 210 189 203 215C196 241 186 264 181 285C176 306 172 326 176 342C180 358 192 375 203 379"/><path d="M203 379C214 383 230 366 243 364C256 362 274 357 284 364C294 371 303 391 306 405C309 419 306 437 301 450C296 463 279 468 276 481"/><path d="M276 481C273 494 273 517 281 527C289 537 310 543 322 541C334 539 344 523 355 513"/><path d="M355 513C366 503 382 492 390 480C398 468 395 454 400 442C405 430 407 411 418 409"/><path d="M418 409C429 407 454 418 468 428C482 438 496 453 503 470C510 487 509 510 512 530C515 550 514 574 520 590C526 606 539 620 550 626"/><path d="M550 626C561 632 578 632 588 626C598 620 606 603 609 590C612 577 607 562 605 546"/><path d="M605 546C603 530 597 509 598 492C599 475 604 455 611 443C618 431 628 425 638 421C648 417 658 419 668 417"/><path d="M668 417C678 415 691 415 700 409C709 403 717 391 722 379C727 367 725 346 730 336"/><path d="M730 336C735 326 744 316 752 317C760 318 770 332 778 344C786 356 791 377 803 386C815 395 833 398 850 398C867 398 887 388 905 387C923 386 950 393 959 394"/></g></svg>
+        <span class="name key" style="left:50.2%;top:4%">Road</span>
+        <span class="name on key" style="left:20.3%;top:25.4%">Entrance</span>
         <span class="name" style="left:53.7%;top:23.2%">Veranda</span>
-        <span class="name" style="left:19.4%;top:38.3%">Cash<br>counter</span>
+        <span class="name on" style="left:19.4%;top:38.3%">Cash<br>counter</span>
         <span class="name on" style="left:71.3%;top:34.4%">Window bar</span>
-        <span class="name" style="left:91.1%;top:41.4%">Toilets</span>
+        <span class="name key" style="left:91.1%;top:41.4%">Toilets</span>
         <span class="name" style="left:46.4%;top:45.3%">Road side</span>
-        <span class="name on" style="left:41.1%;top:56.6%">Koi pond</span>
+        <span class="name on key" style="left:41.1%;top:56.6%">Koi pond</span>
         <span class="name up" style="left:63.2%;top:72.5%">Sushi bar</span>
-        <span class="name up" style="left:78.8%;top:66%">Kitchen</span>
+        <span class="name up key" style="left:78.8%;top:66%">Kitchen</span>
         <span class="name" style="left:35.8%;top:81.1%">Family bench</span>
         <span class="name" style="left:50%;top:81.1%">Garden tables</span>
         <span class="name" style="left:45.9%;top:95.9%">Garden</span>
-        <button type="button" class="pin" data-spot="1" aria-pressed="true" style="--px:20.3%;--py:46.7%;--ax:19.2%;--ay:37.7%"><b>1</b></button>
-        <button type="button" class="pin" data-spot="2" aria-pressed="false" style="--px:27.6%;--py:59.3%;--ax:24.7%;--ay:44.9%"><b>2</b></button>
-        <button type="button" class="pin" data-spot="3" aria-pressed="false" style="--px:35.5%;--py:63.3%;--ax:32.8%;--ay:49.4%"><b>3</b></button>
-        <button type="button" class="pin" data-spot="4" aria-pressed="false" style="--px:41.8%;--py:50.4%;--ax:40.1%;--ay:41.9%"><b>4</b></button>
-        <button type="button" class="pin" data-spot="5" aria-pressed="false" style="--px:55%;--py:77.2%;--ax:53.5%;--ay:62.3%"><b>5</b></button>
-        <button type="button" class="pin" data-spot="6" aria-pressed="false" style="--px:60.5%;--py:67.3%;--ax:59%;--ay:52.8%"><b>6</b></button>
-        <button type="button" class="pin" data-spot="7" aria-pressed="false" style="--px:66.8%;--py:51.4%;--ax:64.8%;--ay:38%"><b>7</b></button>
-        <button type="button" class="pin" data-spot="8" aria-pressed="false" style="--px:73%;--py:41.4%;--ax:69.8%;--ay:31.9%"><b>8</b></button>
-        <button type="button" class="pin" data-spot="9" aria-pressed="false" style="--px:95.9%;--py:48.6%;--ax:93%;--ay:36.5%"><b>9</b></button>
+        <svg class="koi" viewBox="-54 -25 108 50" aria-hidden="true"><path class="tail" d="M-24 0C-33 -3 -41 -11 -50 -14C-46 -7 -44 -3 -43 0C-44 3 -46 7 -50 14C-41 11 -33 3 -24 0Z"/><path class="fins" d="M25 -9C20 -18 11 -21 5 -20C8 -14 12 -11 17 -9ZM25 9C20 18 11 21 5 20C8 14 12 11 17 9Z"/><path d="M47 0C45 -8 32 -12 15 -11C-3 -10 -18 -5 -29 -2L-29 2C-18 5 -3 10 15 11C32 12 45 8 47 0Z"/><path class="patch" d="M33 -10C28 -5 28 5 33 10C27 12 20 11.5 16 11C20 4 20 -4 16 -11C21 -11.5 28 -12 33 -10ZM4 -10C0 -4 -2 3 3 10C-4 9 -10 7.5 -14 6C-11 2 -11 -3 -13 -6.5C-8 -8 -2 -9.5 4 -10Z"/><circle cx="38" cy="-5.5" r="1.8"/><circle cx="38" cy="5.5" r="1.8"/></svg>
+        <button type="button" class="pin" data-spot="1" style="left:20.3%;top:46.7%" aria-label="Go to 1, Bonsai in the moon window"><b>1</b></button>
+        <button type="button" class="pin" data-spot="2" style="left:27.6%;top:59.3%" aria-label="Go to 2, Moon seat"><b>2</b></button>
+        <button type="button" class="pin" data-spot="3" style="left:35.5%;top:63.3%" aria-label="Go to 3, Wishing well and plaques"><b>3</b></button>
+        <button type="button" class="pin" data-spot="4" style="left:41.8%;top:50.4%" aria-label="Go to 4, Stone edge of the pond"><b>4</b></button>
+        <button type="button" class="pin" data-spot="5" style="left:55%;top:77.2%" aria-label="Go to 5, Blossom table"><b>5</b></button>
+        <button type="button" class="pin" data-spot="6" style="left:60.5%;top:67.3%" aria-label="Go to 6, Sushi house lanterns"><b>6</b></button>
+        <button type="button" class="pin" data-spot="7" style="left:66.8%;top:51.4%" aria-label="Go to 7, Heart window"><b>7</b></button>
+        <button type="button" class="pin" data-spot="8" style="left:73%;top:41.4%" aria-label="Go to 8, Umbrellas and fish wall"><b>8</b></button>
+        <button type="button" class="pin" data-spot="9" style="left:95.9%;top:48.6%" aria-label="Go to 9, Moon mirror"><b>9</b></button>
+      </div>
+      <div class="frame">
+        <ol class="stops" id="stops">
+        <li class="stop whole"><img src="img/above-1600.webp" srcset="img/above-800.webp 800w, img/above-1600.webp 1600w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1600" height="1000" loading="lazy" decoding="async" alt="The restaurant seen from above with the roof lifted off"><div><h3>With the roof lifted off</h3><p>Arrival is on the left, the pond in the middle and the sushi house on the right. Keep scrolling to follow the koi.</p></div></li>
+        <li class="stop"><img src="img/moon-1600.webp" srcset="img/moon-800.webp 800w, img/moon-1600.webp 1200w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="A bonsai in front of the round window"><div><h3><b>1</b>Bonsai in the moon window</h3><p>The first thing guests meet, glowing day and night.</p></div></li>
+        <li class="stop"><img src="img/moon-seat-1600.webp" srcset="img/moon-seat-800.webp 800w, img/moon-seat-1600.webp 1200w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="The round moon seat with two cushions"><div><h3><b>2</b>Moon seat</h3><p>Two people fit inside the glowing circle.</p></div></li>
+        <li class="stop"><img src="img/well-1600.webp" srcset="img/well-800.webp 800w, img/well-1600.webp 1600w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The wishing well and the wish plaques"><div><h3><b>3</b>Wishing well and plaques</h3><p>Drop a coin in the well, then hang a wish on the rack.</p></div></li>
+        <li class="stop"><img src="img/pond-edge-1600.webp" srcset="img/pond-edge-800.webp 800w, img/pond-edge-1600.webp 1600w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The stone edge of the koi pond"><div><h3><b>4</b>Stone edge of the pond</h3><p>Sit beside the koi, with paper koi overhead.</p></div></li>
+        <li class="stop"><img src="img/blossom-1600.webp" srcset="img/blossom-800.webp 800w, img/blossom-1600.webp 1600w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The blossom table by the garden"><div><h3><b>5</b>Blossom table</h3><p>A table for two under a silk blossom tree.</p></div></li>
+        <li class="stop"><img src="img/sushi-1600.webp" srcset="img/sushi-800.webp 800w, img/sushi-1600.webp 1600w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The sushi house with its lanterns"><div><h3><b>6</b>Sushi house lanterns</h3><p>Lanterns, an indigo curtain and clay tiles in one frame.</p></div></li>
+        <li class="stop"><img src="img/heart-1600.webp" srcset="img/heart-800.webp 800w, img/heart-1600.webp 1600w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="The heart window in the side of the sushi house"><div><h3><b>7</b>Heart window</h3><p>An old good-luck shape from Japanese temples, looking in at the chef.</p></div></li>
+        <li class="stop"><img src="img/umbrellas-1600.webp" srcset="img/umbrellas-800.webp 800w, img/umbrellas-1600.webp 1600w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1600" height="900" loading="lazy" decoding="async" alt="Paper umbrellas and the wall of fish names"><div><h3><b>8</b>Umbrellas and fish wall</h3><p>Paper umbrellas over 24 fish names in brush script.</p></div></li>
+        <li class="stop"><img src="img/mirror-1600.webp" srcset="img/mirror-800.webp 800w, img/mirror-1600.webp 1200w" sizes="(min-aspect-ratio: 1/1) 42vw, 100vw" width="1200" height="900" loading="lazy" decoding="async" alt="The round mirror over the wash basin"><div><h3><b>9</b>Moon mirror</h3><p>A ring of light over the wash basin.</p></div></li>
+        </ol>
       </div>
     </div>
-    <div class="spot">
-      <img id="spot-img" src="img/moon-1600.webp" width="1200" height="900" loading="lazy" alt="A bonsai in front of the round window">
-      <div aria-live="polite"><h3 id="spot-name">Bonsai in the moon window</h3><p id="spot-text">The first thing guests meet, glowing day and night.</p></div>
-      <ul class="spots" aria-label="Nine places for a photo">
-        <li><button type="button" data-spot="1" data-img="moon" data-text="The first thing guests meet, glowing day and night." aria-pressed="true">1 Bonsai in the moon window</button></li>
-        <li><button type="button" data-spot="2" data-img="moon-seat" data-text="Two people fit inside the glowing circle." aria-pressed="false">2 Moon seat</button></li>
-        <li><button type="button" data-spot="3" data-img="well" data-text="Drop a coin in the well, then hang a wish on the rack." aria-pressed="false">3 Wishing well and plaques</button></li>
-        <li><button type="button" data-spot="4" data-img="pond-edge" data-text="Sit beside the koi, with paper koi overhead." aria-pressed="false">4 Stone edge of the pond</button></li>
-        <li><button type="button" data-spot="5" data-img="blossom" data-text="A table for two under a silk blossom tree." aria-pressed="false">5 Blossom table</button></li>
-        <li><button type="button" data-spot="6" data-img="sushi" data-text="Lanterns, an indigo curtain and clay tiles in one frame." aria-pressed="false">6 Sushi house lanterns</button></li>
-        <li><button type="button" data-spot="7" data-img="heart" data-text="An old good-luck shape from Japanese temples, looking in at the chef." aria-pressed="false">7 Heart window</button></li>
-        <li><button type="button" data-spot="8" data-img="umbrellas" data-text="Paper umbrellas over 24 fish names in brush script." aria-pressed="false">8 Umbrellas and fish wall</button></li>
-        <li><button type="button" data-spot="9" data-img="mirror" data-text="A ring of light over the wash basin." aria-pressed="false">9 Moon mirror</button></li>
-      </ul>
-    </div>
   </div>
-  <div class="plan-foot">
+  <div class="wrap plan-foot">
     <table class="seats">
       <thead><tr><th scope="col"><b>Place</b></th><td><b>Seats</b></td></tr></thead>
       <tbody>
@@ -160,7 +154,7 @@
     </table>
     <div>
       <p>Every seat is a chair, a cushioned bench or a stool. There is no floor seating and there are no steps inside, so shoes stay on.</p>
-      <p>The walkways around the pond are 0.9 to 1 m wide.</p>
+      <p>The walkways around the pond are 0.9 to 1&nbsp;m wide.</p>
     </div>
   </div>
 </section>
@@ -294,20 +288,20 @@
   <div class="wrap">
     <div class="drawings-head">
       <div>
-        <h2>Download the drawings</h2>
+        <h2>The drawings</h2>
         <p class="note">Concept design, not for construction. Measure on site before building from these drawings.</p>
       </div>
-      <ul class="files">
-        <li><div><strong>Drawing set</strong><span>All four sheets, PDF at A2, 0.3 MB</span></div><a class="btn" href="downloads/restaurant-drawings-a2.pdf" download="Restaurant drawings A2.pdf">Download PDF</a></li>
-        <li><div><strong>CAD file</strong><span>Full size in millimetres, DXF, 1.6 MB</span></div><a class="btn" href="downloads/restaurant-drawings.dxf" download="Restaurant drawings.dxf">Download DXF</a></li>
-        <li><div><strong>All 21 pictures</strong><span>Full-size JPEGs, ZIP, 5.5 MB</span></div><a class="btn" href="downloads/restaurant-pictures.zip" download="Restaurant pictures.zip">Download ZIP</a></li>
-      </ul>
+      <div class="get">
+        <a class="btn" href="downloads/restaurant-drawings-a2.pdf" download="Restaurant drawings A2.pdf">Download the drawings</a>
+        <p>All four sheets in one PDF, 0.3 MB.</p>
+        <p class="also">Also here: the <a href="downloads/restaurant-drawings.dxf" download="Restaurant drawings.dxf">CAD file</a> (DXF, 1.6 MB) and <a href="downloads/restaurant-pictures.zip" download="Restaurant pictures.zip">all 21 pictures</a> (ZIP, 5.5 MB).</p>
+      </div>
     </div>
     <ul class="sheets">
-      <li><a class="look" href="downloads/a-01-floor-plan.pdf"><img src="img/a-01-floor-plan.webp" width="1684" height="1191" loading="lazy" alt="Open sheet A-01, floor plan"></a><div><h3>A-01 Floor plan</h3><a href="downloads/a-01-floor-plan.pdf" download="A-01 Floor plan.pdf">Download this sheet</a></div></li>
-      <li><a class="look" href="downloads/a-02-ceiling-and-lighting.pdf"><img src="img/a-02-ceiling-and-lighting.webp" width="1684" height="1191" loading="lazy" alt="Open sheet A-02, ceiling and lighting"></a><div><h3>A-02 Ceiling and lighting</h3><a href="downloads/a-02-ceiling-and-lighting.pdf" download="A-02 Ceiling and lighting.pdf">Download this sheet</a></div></li>
-      <li><a class="look" href="downloads/a-03-sections.pdf"><img src="img/a-03-sections.webp" width="1684" height="1191" loading="lazy" alt="Open sheet A-03, sections"></a><div><h3>A-03 Sections</h3><a href="downloads/a-03-sections.pdf" download="A-03 Sections.pdf">Download this sheet</a></div></li>
-      <li><a class="look" href="downloads/a-04-street-front-and-koi-pond.pdf"><img src="img/a-04-street-front-and-koi-pond.webp" width="1684" height="1191" loading="lazy" alt="Open sheet A-04, street front and koi pond"></a><div><h3>A-04 Street front and koi pond</h3><a href="downloads/a-04-street-front-and-koi-pond.pdf" download="A-04 Street front and koi pond.pdf">Download this sheet</a></div></li>
+      <li><a href="downloads/a-01-floor-plan.pdf"><img src="img/a-01-floor-plan.webp" width="1684" height="1191" loading="lazy" alt=""><h3>A-01 Floor plan</h3></a></li>
+      <li><a href="downloads/a-02-ceiling-and-lighting.pdf"><img src="img/a-02-ceiling-and-lighting.webp" width="1684" height="1191" loading="lazy" alt=""><h3>A-02 Ceiling and lighting</h3></a></li>
+      <li><a href="downloads/a-03-sections.pdf"><img src="img/a-03-sections.webp" width="1684" height="1191" loading="lazy" alt=""><h3>A-03 Sections</h3></a></li>
+      <li><a href="downloads/a-04-street-front-and-koi-pond.pdf"><img src="img/a-04-street-front-and-koi-pond.webp" width="1684" height="1191" loading="lazy" alt=""><h3>A-04 Street front and koi pond</h3></a></li>
     </ul>
   </div>
 </section>
